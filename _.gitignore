@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+health_env/
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+.DS_Store
+.streamlit/
